@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brand & Identity Designer Portfolio</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configure Tailwind to use Inter font and define custom styles -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'neutral-dark': '#1f2937',
+                        'neutral-light': '#f9fafb',
+                        'neutral-medium': '#d1d5db',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom styles for smooth scrolling and clean typography */
+        html {
+            scroll-behavior: smooth;
+        }
+        .section-title {
+            position: relative;
+            display: inline-block;
+            padding-bottom: 8px;
+        }
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 50%; /* Subtle underline effect */
+            height: 2px;
+            background-color: #1f2937;
+            transition: width 0.3s ease;
+        }
+        /* Custom hover effect for portfolio cards */
+        .portfolio-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+        }
+        .portfolio-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+    </style>
+</head>
+<body class="font-sans text-neutral-dark bg-white">
+
+    <!-- Navigation Bar -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm shadow-sm">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <!-- Logo/Name -->
+                <a href="#" class="text-xl font-bold tracking-tight">SARIAH'S STUDIO.</a>
+
+                <!-- Desktop Navigation Links -->
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-gray-500 hover:text-neutral-dark transition-colors">Home</a>
+                    <a href="#portfolio" class="text-gray-500 hover:text-neutral-dark transition-colors">Portfolio</a>
+                    <a href="#about" class="text-gray-500 hover:text-neutral-dark transition-colors">Expertise</a>
+                    <a href="#contact" class="text-gray-500 hover:text-neutral-dark transition-colors">Contact</a>
+                </div>
+
+                <!-- Mobile Menu Button (Hamburger) -->
+                <button id="mobile-menu-button" class="md:hidden p-2 rounded-md hover:bg-gray-100 focus:outline-none transition-colors" aria-label="Toggle navigation">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                </button>
+            </div>
+        </nav>
+
+        <!-- Mobile Menu (Hidden by default) -->
+        <div id="mobile-menu" class="hidden md:hidden">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#home" class="block px-3 py-2 rounded-md text-base font-medium text-neutral-dark hover:bg-gray-50">Home</a>
+                <a href="#portfolio" class="block px-3 py-2 rounded-md text-base font-medium text-neutral-dark hover:bg-gray-50">Portfolio</a>
+                <a href="#about" class="block px-3 py-2 rounded-md text-base font-medium text-neutral-dark hover:bg-gray-50">Expertise</a>
+                <a href="#contact" class="block px-3 py-2 rounded-md text-base font-medium text-neutral-dark hover:bg-gray-50">Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- 1. Hero Section -->
+        <section id="home" class="h-screen flex items-center justify-center bg-neutral-light/50 border-b border-gray-100">
+            <div class="max-w-4xl text-center px-4 sm:px-6 lg:px-8">
+                <h1 class="text-5xl sm:text-7xl font-extrabold leading-none tracking-tight mb-6">
+                    Brand & Identity <br class="sm:hidden"> Graphic Designer.
+                </h1>
+                <p class="text-xl sm:text-2xl text-gray-500 mb-10 max-w-2xl mx-auto">
+                    Crafting timeless visual systems for ambitious businesses. Let's build a brand that lasts.
+                </p>
+                <a href="#portfolio" class="inline-flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-xl text-white bg-neutral-dark hover:bg-gray-700 transition duration-300 ease-in-out shadow-lg">
+                    View Latest Work
+                </a>
+            </div>
+        </section>
+
+        <!-- 2. Portfolio Section -->
+        <section id="portfolio" class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-bold section-title mb-4">Selected Projects</h2>
+                    <p class="text-gray-500 text-lg">
+                        A curated selection of my core brand identity work. <br>
+                        <a href="https://www.behance.net/sariahnilsen1" target="_blank" class="text-neutral-dark font-medium hover:underline">
+                            See the full collection on benhance.net &rarr;
+                        </a>
+                    </p>
+                </div>
+
+                <!-- Portfolio Grid (Responsive 1, 2, or 3 columns) -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                    <!-- Project 1: Local Community Center Logo (Simulated Project) -->
+                    <div class="portfolio-card bg-neutral-light rounded-2xl overflow-hidden shadow-lg border border-neutral-medium/30">
+                        <a href="https://www.behance.net/sariahnilsen1" target="_blank" aria-label="View Project on Behance">
+                            <img src="https://placehold.co/800x600/f0f0f0/333333?text=Community+Center+Logo" alt="Visual identity for a community center" class="w-full h-64 object-cover">
+                        </a>
+                        <div class="p-6">
+                            <span class="text-sm font-semibold text-gray-500 uppercase tracking-wider">Community Identity & Logo Design</span>
+                            <h3 class="text-xl font-bold mt-1 mb-2">The Bright Start Community Center</h3>
+                            <p class="text-gray-600">A vibrant, welcoming visual identity for a non-profit focusing on youth activities.</p>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: E-Sports Team Branding (Simulated Project) -->
+                    <div class="portfolio-card bg-neutral-light rounded-2xl overflow-hidden shadow-lg border border-neutral-medium/30">
+                        <a href="https://www.behance.net/sariahnilsen1" target="_blank" aria-label="View Project on Behance">
+                            <img src="https://placehold.co/800x600/e0e0e0/333333?text=E-Sports+Team+Branding" alt="E-Sports Team Branding Mockup" class="w-full h-64 object-cover">
+                        </a>
+                        <div class="p-6">
+                            <span class="text-sm font-semibold text-gray-500 uppercase tracking-wider">Digital Branding & E-Sports</span>
+                            <h3 class="text-xl font-bold mt-1 mb-2">Nova Stream E-Sports Team</h3>
+                            <p class="text-gray-600">Creating a dynamic and modern visual identity package for a competitive gaming team.</p>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: Art & Craft Supply Store Rebrand (Simulated Project) -->
+                    <div class="portfolio-card bg-neutral-light rounded-2xl overflow-hidden shadow-lg border border-neutral-medium/30">
+                        <a href="https://www.behance.net/sariahnilsen1" target="_blank" aria-label="View Project on Behance">
+                            <img src="https://placehold.co/800x600/d1d1d1/333333?text=Craft+Store+Rebrand" alt="Retail Identity and Packaging" class="w-full h-64 object-cover">
+                        </a>
+                        <div class="p-6">
+                            <span class="text-sm font-semibold text-gray-500 uppercase tracking-wider">Retail Identity & Packaging</span>
+                            <h3 class="text-xl font-bold mt-1 mb-2">Palette Paper Co. Rebrand</h3>
+                            <p class="text-gray-600">Developing a charming and cohesive brand identity for a local craft supply business.</p>
+                        </div>
+                    </div>
+
+                    <!-- Project 4: School Event Poster Series (Simulated Project) -->
+                    <div class="portfolio-card bg-neutral-light rounded-2xl overflow-hidden shadow-lg border border-neutral-medium/30">
+                        <a href="https://www.behance.net/sariahnilsen1" target="_blank" aria-label="View Project on Behance">
+                            <img src="https://placehold.co/800x600/c0c0c0/333333?text=Event+Poster+Series" alt="School event poster campaign" class="w-full h-64 object-cover">
+                        </a>
+                        <div class="p-6">
+                            <span class="text-sm font-semibold text-gray-500 uppercase tracking-wider">Editorial Design & Event Promotion</span>
+                            <h3 class="text-xl font-bold mt-1 mb-2">Spring Festival Poster Campaign</h3>
+                            <p class="text-gray-600">A set of playful and illustrative posters designed to promote school events.</p>
+                        </div>
+                    </div>
+
+                    <!-- Project 5: Personalized Sticker/Pin Collection (Simulated Project) -->
+                    <div class="portfolio-card bg-neutral-light rounded-2xl overflow-hidden shadow-lg border border-neutral-medium/30">
+                        <a href="https://www.behance.net/sariahnilsen1" target="_blank" aria-label="View Project on Behance">
+                            <img src="https://placehold.co/800x600/b0b0b0/333333?text=Merchandise+Illustration" alt="Merchandise Design and Illustration" class="w-full h-64 object-cover">
+                        </a>
+                        <div class="p-6">
+                            <span class="text-sm font-semibold text-gray-500 uppercase tracking-wider">Merchandise Design & Illustration</span>
+                            <h3 class="text-xl font-bold mt-1 mb-2">Doodle Deck Pin Collection</h3>
+                            <p class="text-gray-600">Hand-drawn illustrations turned into a series of fun, marketable merchandise items.</p>
+                        </div>
+                    </div>
+
+                    <!-- Project 6: Eco-Friendly Product Packaging (Simulated Project) -->
+                    <div class="portfolio-card bg-neutral-light rounded-2xl overflow-hidden shadow-lg border border-neutral-medium/30">
+                         <a href="https://www.behance.net/sariahnilsen1" target="_blank" aria-label="View Project on Behance">
+                            <img src="https://placehold.co/800x600/a0a0a0/333333?text=Eco-Friendly+Packaging" alt="Non-Profit Visual Guidelines" class="w-full h-64 object-cover">
+                        </a>
+                        <div class="p-6">
+                            <span class="text-sm font-semibold text-gray-500 uppercase tracking-wider">Sustainable Design & Packaging</span>
+                            <h3 class="text-xl font-bold mt-1 mb-2">Green Glow Skincare Packaging</h3>
+                            <p class="text-gray-600">Minimalist and eco-conscious packaging design for a natural product line.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- General Behance Call to Action -->
+                <div class="text-center mt-16">
+                     <a href="https://www.behance.net/sariahnilsen1" target="_blank" class="inline-flex items-center justify-center px-6 py-3 border border-neutral-dark text-base font-medium rounded-xl text-neutral-dark hover:bg-neutral-dark hover:text-white transition duration-300 ease-in-out shadow-md">
+                        Explore All Projects on Behance
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 3. Expertise/About Section -->
+        <section id="about" class="py-20 bg-neutral-light/50 border-t border-b border-gray-100">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-bold section-title mb-4">My Expertise</h2>
+                    <p class="text-gray-500 text-lg">Focused on strategic design that drives growth and recognition.</p>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Service 1 -->
+                    <div class="text-center p-6 bg-white rounded-xl shadow-lg border border-gray-200">
+                        <span class="text-3xl font-bold text-neutral-dark mb-4 block">&bull;</span>
+                        <h3 class="text-xl font-semibold mb-2">Brand Strategy</h3>
+                        <p class="text-gray-600">Defining core values, target audience, and market positioning before any visual design begins.</p>
+                    </div>
+
+                    <!-- Service 2 -->
+                    <div class="text-center p-6 bg-white rounded-xl shadow-lg border border-gray-200">
+                        <span class="text-3xl font-bold text-neutral-dark mb-4 block">&bull;</span>
+                        <h3 class="text-xl font-semibold mb-2">Visual Identity</h3>
+                        <p class="text-gray-600">Designing complete identity systems: logos, typography, color palettes, and visual language.</p>
+                    </div>
+
+                    <!-- Service 3 -->
+                    <div class="text-center p-6 bg-white rounded-xl shadow-lg border border-gray-200">
+                        <span class="text-3xl font-bold text-neutral-dark mb-4 block">&bull;</span>
+                        <h3 class="text-xl font-semibold mb-2">Design Guidelines</h3>
+                        <p class="text-gray-600">Creating comprehensive style guides and asset libraries for consistent internal and external use.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Contact/CTA Section (UPDATED with Form) -->
+        <section id="contact" class="py-20 bg-white">
+            <div class="max-w-xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-bold section-title mb-6 text-center">Let's Connect</h2>
+                <p class="text-xl text-gray-600 mb-8 text-center">
+                    Have a project idea or business inquiry? Fill out the form below to send me a message directly.
+                </p>
+                
+                <!-- Mailto Form -->
+                <form action="mailto:sariahsstudio@gmail.com" method="post" enctype="text/plain" class="space-y-6 bg-neutral-light p-8 rounded-xl shadow-lg border border-gray-100">
+                    
+                    <!-- Hidden Subject Field for Mailto Consistency -->
+                    <!-- This helps ensure the subject line is included in the resulting email -->
+                    <input type="hidden" name="Subject" value="New Business Inquiry from Portfolio Website">
+
+                    <!-- Name Field -->
+                    <div>
+                        <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Your Name</label>
+                        <input type="text" id="name" name="Sender Name" required
+                               class="mt-1 block w-full px-4 py-3 border border-gray-300 rounded-lg shadow-sm focus:ring-neutral-dark focus:border-neutral-dark transition">
+                    </div>
+
+                    <!-- Email Field -->
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Your Email</label>
+                        <input type="email" id="email" name="Reply-to Email" required
+                               class="mt-1 block w-full px-4 py-3 border border-gray-300 rounded-lg shadow-sm focus:ring-neutral-dark focus:border-neutral-dark transition">
+                    </div>
+
+                    <!-- Message Field -->
+                    <div>
+                        <label for="message" class="block text-sm font-medium text-gray-700 mb-1">Your Message</label>
+                        <textarea id="message" name="Message" rows="5" required
+                                  class="mt-1 block w-full px-4 py-3 border border-gray-300 rounded-lg shadow-sm focus:ring-neutral-dark focus:border-neutral-dark transition"></textarea>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <button type="submit"
+                            class="w-full inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-xl text-white bg-neutral-dark hover:bg-gray-700 transition duration-300 ease-in-out shadow-lg">
+                        Send Inquiry
+                    </button>
+                    
+                    <p class="text-xs text-center text-gray-500 mt-4">
+                        Note: Submitting this form will open your default email application.
+                    </p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-neutral-dark py-12 mt-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-gray-300">
+            <p class="mb-4 text-lg font-semibold">Brand & Identity Designer</p>
+            <div class="space-x-4 mb-6 text-sm">
+                <!-- Updated Email Link -->
+                <a href="mailto:sariahsstudio@gmail.com" class="hover:text-white transition-colors">Email Me</a>
+                <span>&bull;</span>
+                <a href="https://www.linkedin.com" target="_blank" class="hover:text-white transition-colors">LinkedIn</a>
+                <span>&bull;</span>
+                <a href="https://www.behance.net/sariahnilsen1" target="_blank" class="hover:text-white transition-colors">Behance</a>
+            </div>
+            <p class="text-sm text-gray-500">&copy; <span id="year"></span> SARIAH'S STUDIO. All rights reserved. Built with modern, minimal design principles.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Mobile Menu and Footer Year -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const menuButton = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+
+            // 1. Mobile Menu Toggle
+            menuButton.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            // 2. Hide Mobile Menu when a link is clicked
+            mobileMenu.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                });
+            });
+
+            // 3. Set current year in footer
+            document.getElementById('year').textContent = new Date().getFullYear();
+        });
+    </script>
+</body>
+</html>
